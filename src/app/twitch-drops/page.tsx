@@ -23,12 +23,12 @@ export default async function Page() {
         <main>
             <h1>🎮 Aktive Twitch Drops</h1>
             <p>
-                Hold deg oppdatert med de nyeste aktive Twitch Drops på tvers av ulike spill — alt på ett sted. Denne siden
-                er laget for å vise en oversikt over de Twitch-dropsene som er tilgjengelige akkurat nå
+                Hold deg oppdatert på de nyeste aktive Twitch Drops på tvers av ulike spill – alt på ett sted. Denne siden
+                gir deg en oversikt over Twitch Drops som er tilgjengelige akkurat nå.
             </p>
             <p>
                 Dataene for Twitch Drops hentes fra Sunkwi Twitch Drops API. Stor takk til bidragsyterne for å gjøre denne
-                informasjonen tilgjengelig
+                informasjonen tilgjengelig.
             </p>
 
             <GameLayout games={games}/>

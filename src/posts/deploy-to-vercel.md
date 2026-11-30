@@ -1,7 +1,7 @@
 ﻿---
 title: 'Deploy en Next.js-applikasjon til Vercel'
 description:
-  En kort, guide for å deploye din Next.js-applikasjon til Vercel.
+  En kort guide til å deploye Next.js-applikasjonen din til Vercel.
 date: '2025-02-04'
 author: 'Olav Fykse'
 draft: false
@@ -13,9 +13,9 @@ tags:
   - React
 ---
 
-Du har laget en helt fantastisk Next.js-applikasjon, men hva gjør vel det når det er bare du som kan bruke den? La oss ta en titt på hvordan denne kan publiseres på nettet, slik at alle kan få glede av den. Her er det mange veier til rom, men vi skal se på en av de enkleste og mest populære, hvertfall for hobbybruk: **Vercel**.
+Du har laget en helt fantastisk Next.js-applikasjon, men hva gjør vel det når det bare er du som kan bruke den? La oss ta en titt på hvordan den kan publiseres på nettet, slik at alle kan få glede av den. Det finnes mange veier til målet, men her skal vi se på en av de enkleste og mest populære løsningene for hobbybruk: **Vercel**.
 
-Vercel er en hostingplattform med innebygd støtte for Next.js (Skulle bare mangle si😅). Her er en kort, teknisk steg-for-steg-guide for å deploye en Next.js-applikasjon.
+Vercel er en hostingplattform med innebygd støtte for Next.js (skulle bare mangle 😅). Her er en kort teknisk veiledning om hvordan du deployer en Next.js-applikasjon.
 
 ![image](/blog/images/git-vercel.png)
 
@@ -49,7 +49,7 @@ DATABASE_URL=your_database_url
 NEXT_PUBLIC_API_URL=https://api.example.com
 ```
 
-Husk at variabler med prefikset `NEXT_PUBLIC_` blir eksponert til klienten, putt derfor aldri sensitive verdier her.
+Husk at variabler med prefikset `NEXT_PUBLIC_` blir eksponert til klienten. Ikke legg sensitive verdier her.
 
 ## Steg 4: Deploy applikasjonen
 

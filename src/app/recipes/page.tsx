@@ -17,7 +17,7 @@ export default function RecipesPage() {
                 <p className={styles.eyebrow}>Fra kjøkkenet</p>
                 <h1>Oppskrifter</h1>
                 <p className={styles.description}>
-                    En samling gode ting å lage – Oppskrifter jeg har laget, eller andres som jeg har modifisert.
+                    En samling gode ting å lage – oppskrifter jeg har laget, eller oppskrifter fra andre som jeg har tilpasset.
                 </p>
             </header>
 

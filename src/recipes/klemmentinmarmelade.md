@@ -1,5 +1,5 @@
 ---
-title: Klemmentinmarmelade
+title: Klementinmarmelade
 description: Syltetøy med julestemning!
 date: '2026-11-12'
 category: Syltetøy

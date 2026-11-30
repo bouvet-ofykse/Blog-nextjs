@@ -14,8 +14,8 @@ export default function Home() {
                     <span className={styles.headlineAccent}>Dette er mitt lille hjørne av internett.</span>
                 </h1>
                 <p className={styles.intro}>
-                    Her samler jeg ting jeg lager, lærer og har lyst til å huske, evt dele.
-                    Litt om koding, noen småprosjekter og litt oppskrifter på mat jeg har laget.
+                    Her samler jeg ting jeg lager, lærer og har lyst til å huske, og eventuelt dele.
+                    Litt om koding, noen småprosjekter og oppskrifter på mat jeg har laget.
                 </p>
                 <div className={styles.actions}>
                     <Link href="/blog" className={styles.primaryAction}>
